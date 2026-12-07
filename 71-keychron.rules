@@ -1,0 +1,2 @@
+# Keychron keyboards (vendor 3434) - allow WebHID access (Keychron Launcher / VIA) for the logged-in user
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3434", MODE="0660", TAG+="uaccess"
